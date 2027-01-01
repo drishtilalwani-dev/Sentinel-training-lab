@@ -23,7 +23,7 @@
 Connected **Azure Activity**, **Microsoft Entra ID** and **Microsoft 365 Insider Risk Management**.
 
 <p align="center">
-  <img src="pictures/data_connectors.png" alt="Data connectors" width="600">
+  <img src="pictures/dataconnectors.png" alt="Data connectors" width="600">
 </p>
 
 ---
@@ -38,7 +38,7 @@ OfficeActivity
 ```
 
 <p align="center">
-  <img src="pictures/advanced_hunting.png" alt="Advanced hunting" width="600">
+  <img src="pictures/advance hunting.png" alt="Advanced hunting" width="600">
 </p>
 
 ---
@@ -80,6 +80,13 @@ SigninLogs
   <img src="pictures/customrule1.png" alt="Rule query" width="600">
 </p>
 
+<p align="center">
+  <img src="pictures/customrule2.png" alt="Rule query" width="600">
+</p>
+
+<p align="center">
+  <img src="pictures/customrule3.png" alt="Rule query" width="600">
+</p>
 ---
 
 ## 🎓 What I learned
