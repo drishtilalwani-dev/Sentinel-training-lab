@@ -23,7 +23,7 @@
 Connected **Azure Activity**, **Microsoft Entra ID** and **Microsoft 365 Insider Risk Management**.
 
 <p align="center">
-  <img src="pictures/dataconnectors.png" alt="Data connectors" width="600">
+  <img src="pictures/data connectors.png" alt="Data connectors" width="600">
 </p>
 
 ---
